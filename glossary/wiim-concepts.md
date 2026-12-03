@@ -8,7 +8,7 @@
 **読み**: あんきろん
 **別名**: 計量粘性粒子 / 時空錨粒子
 **分野**: 架空粒子・一般相対性理論
-**関連記事**: [wiim_021](../docs/physics/wiim_021.md), [wiim_022](../docs/physics/wiim_022.md), [wiim_049](../docs/physics/wiim_049.md), [wiim_050](../docs/quantum/wiim_050.md), [wiim_051](../docs/physics/wiim_051.md), [wiim_074](../docs/physics/wiim_074.md), [wiim_077](../docs/physics/wiim_077.md), [wiim_078](../docs/cosmology/wiim_078.md), [wiim_089](../docs/cosmology/wiim_089.md), [wiim_097](../docs/physics/wiim_097.md), [wiim_140](../docs/cosmology/wiim_140.md)
+**関連記事**: [wiim_021](../docs/physics/wiim_021.md), [wiim_022](../docs/physics/wiim_022.md), [wiim_049](../docs/physics/wiim_049.md), [wiim_050](../docs/quantum/wiim_050.md), [wiim_051](../docs/physics/wiim_051.md), [wiim_074](../docs/physics/wiim_074.md), [wiim_077](../docs/physics/wiim_077.md), [wiim_078](../docs/cosmology/wiim_078.md), [wiim_089](../docs/cosmology/wiim_089.md), [wiim_097](../docs/physics/wiim_097.md), [wiim_140](../docs/cosmology/wiim_140.md), [wiim_151](../docs/cosmology/wiim_151.md)
 
 WhatIfImpossibleの思考実験（[wiim_022](../docs/physics/wiim_022.md)）で命名された架空粒子。ギリシャ語「ἄγκυρα（ankyra：錨）」に由来し、**時空の計量テンソルそのもの**に直接結合するという、既知のいかなる粒子とも異なる性質を持つと仮定される。
 
@@ -274,7 +274,7 @@ WhatIfImpossibleの思考実験記事（[wiim_002](../docs/cosmology/wiim_002.md
 **読み**: こーらりゅうし
 **別名**: 空間超越粒子 / χώρα粒子
 **分野**: 架空粒子・時空間物理学
-**関連記事**: [wiim_013](../docs/physics/wiim_013.md), [wiim_050](../docs/quantum/wiim_050.md), [wiim_063](../docs/physics/wiim_063.md), [wiim_072](../docs/quantum/wiim_072.md), [wiim_074](../docs/physics/wiim_074.md), [wiim_077](../docs/physics/wiim_077.md), [wiim_081](../docs/physics/wiim_081.md), [wiim_086](../docs/physics/wiim_086.md), [wiim_089](../docs/cosmology/wiim_089.md), [wiim_124](../docs/physics/wiim_124.md), [wiim_136](../docs/cosmology/wiim_136.md)
+**関連記事**: [wiim_013](../docs/physics/wiim_013.md), [wiim_050](../docs/quantum/wiim_050.md), [wiim_063](../docs/physics/wiim_063.md), [wiim_072](../docs/quantum/wiim_072.md), [wiim_074](../docs/physics/wiim_074.md), [wiim_077](../docs/physics/wiim_077.md), [wiim_081](../docs/physics/wiim_081.md), [wiim_086](../docs/physics/wiim_086.md), [wiim_089](../docs/cosmology/wiim_089.md), [wiim_124](../docs/physics/wiim_124.md), [wiim_136](../docs/cosmology/wiim_136.md), [wiim_151](../docs/cosmology/wiim_151.md)
 
 WhatIfImpossibleの思考実験（[wiim_013](../docs/physics/wiim_013.md)）で命名された架空粒子。プラトンが対話篇『ティマイオス』で「空間・場所の器」を意味するために用いた古代ギリシャ語「χώρα（chora）」に由来する。
 
@@ -292,7 +292,7 @@ WhatIfImpossibleの思考実験（[wiim_013](../docs/physics/wiim_013.md)）で�
 **読み**: こずみっくまいす
 **別名**: 宇宙菌糸知性 / 惑星間菌糸ネットワーク / 分散菌糸知性
 **分野**: 架空生命体・宇宙生物学・分散知性
-**関連記事**: [wiim_008](../docs/biology/wiim_008.md), [wiim_025](../docs/biology/wiim_025.md), [wiim_059](../docs/biology/wiim_059.md), [wiim_068](../docs/biology/wiim_068.md), [wiim_083](../docs/biology/wiim_083.md), [wiim_084](../docs/biology/wiim_084.md), [wiim_100](../docs/biology/wiim_100.md), [wiim_117](../docs/biology/wiim_117.md), [wiim_120](../docs/biology/wiim_120.md), [wiim_129](../docs/biology/wiim_129.md), [wiim_150](../docs/biology/wiim_150.md)
+**関連記事**: [wiim_008](../docs/biology/wiim_008.md), [wiim_025](../docs/biology/wiim_025.md), [wiim_059](../docs/biology/wiim_059.md), [wiim_068](../docs/biology/wiim_068.md), [wiim_083](../docs/biology/wiim_083.md), [wiim_084](../docs/biology/wiim_084.md), [wiim_100](../docs/biology/wiim_100.md), [wiim_117](../docs/biology/wiim_117.md), [wiim_120](../docs/biology/wiim_120.md), [wiim_129](../docs/biology/wiim_129.md), [wiim_150](../docs/biology/wiim_150.md), [wiim_151](../docs/cosmology/wiim_151.md)
 
 WhatIfImpossibleの思考実験（[wiim_008](../docs/biology/wiim_008.md)）で命名された架空の生命体・知性体。「Cosmic（宇宙的）」と「Myce（[マイセリウム](biology.md)：菌糸）」を組み合わせた造語で、放射線耐性を持つ菌類が宇宙空間に適応・進化し、惑星間を繋ぐ菌糸ネットワークとして[太陽](astronomy.md)系規模の分散知性を形成した状態を指す。
 
@@ -565,7 +565,7 @@ WIIMにおける因果矛盾の自動解消を支配する根本命題。空間�
 
 **読み**: ぱらどっくすりゅうし
 **分野**: 理論物理学・因果律・仮説粒子
-**関連記事**: [wiim_023](../docs/physics/wiim_023.md), [wiim_027](../docs/physics/wiim_027.md), [wiim_030](../docs/physics/wiim_030.md), [wiim_049](../docs/physics/wiim_049.md)
+**関連記事**: [wiim_023](../docs/physics/wiim_023.md), [wiim_027](../docs/physics/wiim_027.md), [wiim_030](../docs/physics/wiim_030.md), [wiim_049](../docs/physics/wiim_049.md), [wiim_151](../docs/cosmology/wiim_151.md)
 
 [FTL航法](sf-concepts.md)や時間遡行などの時空歪曲操作の後に因果矛盾が「自動的に解消」され、その痕跡として検出される仮説上の何かを指す暫定名（[wiim_030](../docs/physics/wiim_030.md)）。「[ダークマター](speculative.md)」が正体不明の質量源につけられたラベルであるように、この名称は「因果矛盾を解消する何か」への便宜的な呼称にすぎない。
 

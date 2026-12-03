@@ -4,6 +4,11 @@
 
 | 日付 | 種別 | ID | タイトル / 用語名 |
 |------|------|-----|-----------------|
+| 2026-12-03 | 記事 | wiim_152 | [磁気嵐のない世界——ヘリオモールが完成したら、オーロラと宇宙ごみと文明はどう変わるか](cosmology/wiim_152.md) |
+| 2026-12-03 | 用語 | g554 | [ヘリオヴェイン（Heliovane）](../glossary/wiim-engineering.md#g554) |
+| 2026-12-03 | 用語 | g553 | [ヘリオポッド（Heliopod）](../glossary/wiim-engineering.md#g553) |
+| 2026-12-03 | 用語 | g552 | [ヘリオモール（Heliomole）](../glossary/wiim-engineering.md#g552) |
+| 2026-11-26 | 記事 | wiim_151 | [ヘリオモール——太陽風の消波ブロックで磁気嵐を防げるか](cosmology/wiim_151.md) |
 | 2026-10-27 | 補遺 | — | [禁域条約——宇宙戦争を終わらせた二国消滅事件](notes/forbidden_zone_treaty.md) |
 | 2026-10-27 | 補遺 | — | [補遺：アンキロンを用いたワープ取り締まり——宇宙交通課の組織と運用](notes/wiim_022_traffic_patrol.md) |
 | 2026-10-27 | 補遺 | — | [マイセリアン・パニック——菌糸支配の恐怖と合一派の解釈](notes/mycelian_horror.md) |
@@ -49,8 +54,3 @@
 | 2026-10-01 | 用語 | g527 | [作用（物理量）（Action）](../glossary/physics.md#g527) |
 | 2026-10-01 | 補遺 | — | [ブレーンヘリクス遺構説——先行文明のワープ装置は、時間を遡る装置でもあったか](notes/wiim_142_brane_helix_relic.md) |
 | 2026-10-01 | 補遺 | — | [技術ツリー — ブレーン宇宙移動系ブランチ](notes/tech_tree_brane.md) |
-| 2026-09-30 | 記事 | wiim_140 | [ダークエネルギーアンカーホール——経路の管の中だけで膨張を止め、目的地を近づけられるか](cosmology/wiim_140.md) |
-| 2026-09-30 | 記事 | wiim_139 | [ダークエネルギーを弱らせる技術——加速膨張に干渉する文明と、弱まりはテクノシグネチャーか](cosmology/wiim_139.md) |
-| 2026-09-30 | 用語 | g526 | [ダークエネルギーアンカーホール（Dark Energy Anchor Hole）](../glossary/wiim-engineering.md#g526) |
-| 2026-09-30 | 用語 | g525 | [クラスニコフ管（Krasnikov Tube）](../glossary/sf-concepts.md#g525) |
-| 2026-09-29 | 記事 | wiim_138 | [膜の裏側の物理——表から見ると破れる法則と、ダークマターとしての裏の世界](cosmology/wiim_138.md) |

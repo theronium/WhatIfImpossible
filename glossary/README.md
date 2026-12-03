@@ -37,7 +37,7 @@ SF・物理学・宇宙論・哲学・生物学にまたがる用語を収録し
 説明文
 ```
 
-用語数: **548**
+用語数: **551**
 
 ---
 
@@ -45,6 +45,9 @@ SF・物理学・宇宙論・哲学・生物学にまたがる用語を収録し
 
 | ID | 用語 | English | カテゴリ |
 |----|------|---------|----------|
+| g554 | [ヘリオヴェイン](wiim-engineering.md) | Heliovane | wiim-engineering |
+| g553 | [ヘリオポッド](wiim-engineering.md) | Heliopod | wiim-engineering |
+| g552 | [ヘリオモール](wiim-engineering.md) | Heliomole | wiim-engineering |
 | g551 | [真空崩壊の庭](wiim-concepts.md) | Garden of Vacuum Decay | wiim-concepts |
 | g550 | [ゲルツェンシュタイン効果](physics.md) | Gertsenshtein Effect | physics |
 | g549 | [等価原理](physics.md) | Equivalence Principle | physics |
@@ -52,9 +55,12 @@ SF・物理学・宇宙論・哲学・生物学にまたがる用語を収録し
 | g547 | [静止トランスファ軌道](astronomy.md) | Geostationary Transfer Orbit | astronomy |
 | g546 | [臨界傾斜角](astronomy.md) | Critical Inclination | astronomy |
 | g545 | [軌道傾斜角](astronomy.md) | Orbital Inclination | astronomy |
-| g544 | [ウンルー効果](quantum.md) | Unruh Effect | quantum |
-| g543 | [真空複屈折](quantum.md) | Vacuum Birefringence | quantum |
-| g542 | [マグネター](astronomy.md) | Magnetar | astronomy |
+
+
+
+
+
+
 
 
 
