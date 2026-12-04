@@ -2,7 +2,7 @@
 title: 技術ツリー — 計量測量・暦ブランチ
 type: note
 date: 2026-04-09
-related: [wiim_022, wiim_033]
+related: [wiim_022, wiim_033, wiim_021, wiim_036]
 ---
 
 ← [技術ツリー一覧](tech_tree.md)
@@ -42,6 +42,11 @@ flowchart LR
     M15 --> M17
     M16 --> M17
     M10 --> M17
+
+    M1 --> M_ES[切れないエネルギー紐 wiim_021\n剛体禁止の下で不変距離を定義]
+    M_ES -->|不変距離から計量そのものの固定へ| M3
+    M3 --> M_CAL[アンキロン暦 wiim_036\n公転軌道上の錨で1年を測る]
+    M_CAL --> M9
 ```
 
 ### 計量ブランチ補正要因

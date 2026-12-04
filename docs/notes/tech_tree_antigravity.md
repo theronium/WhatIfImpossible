@@ -2,7 +2,7 @@
 title: 技術ツリー — 反重力天体・ネグレーザー系ブランチ
 type: note
 date: 2026-04-09
-related: [wiim_031, wiim_064, wiim_065, wiim_066, wiim_067, wiim_080, wiim_132, wiim_133, wiim_134]
+related: [wiim_031, wiim_064, wiim_065, wiim_066, wiim_067, wiim_080, wiim_132, wiim_133, wiim_134, wiim_003]
 ---
 
 ← [技術ツリー一覧](tech_tree.md)
@@ -53,6 +53,8 @@ flowchart LR
     AG18 --> AG19[冷却操作自体が加熱に反転\nレーザー冷却が機能しない]
     AG18 --> AG20[量子論的にはオストログラツキー不安定性\n真空崩壊の縮小版]
     AG20 --> AG21[重力は遮蔽不可能\n真の孤立による安定化も実現できない]
+
+    AG0C --> AG22[負の質量による局所的時間加速 wiim_003\n固有時の進み方を局所的に変える]
 ```
 
 ### 反重力天体系実現限界

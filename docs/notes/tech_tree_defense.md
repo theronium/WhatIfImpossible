@@ -2,7 +2,7 @@
 title: 技術ツリー — 防御・シールド系ブランチ
 type: note
 date: 2026-04-09
-related: [wiim_009, wiim_010, wiim_012, wiim_037, wiim_038, wiim_090, wiim_151, wiim_152]
+related: [wiim_009, wiim_010, wiim_012, wiim_037, wiim_038, wiim_090, wiim_151, wiim_152, wiim_016, wiim_035]
 ---
 
 ← [技術ツリー一覧](tech_tree.md)
@@ -47,4 +47,8 @@ flowchart LR
     D19 --> D20
     D17 -->|骨組みが固定座標を参照| D20
     D20 --> D21[磁気嵐のない世界 wiim_152\n堤防効果・宇宙ごみの掃除役の喪失・両用技術]
+
+    D4 --> D22[時間同期技術 wiim_016\nウラシマ効果を逆用した時間的保護]
+    D_CH --> D22
+    D5 --> D23[グラビトーペイクの逆説 wiim_035\n遮断した重力波エネルギーの行き先\n内部からの崩壊]
 ```

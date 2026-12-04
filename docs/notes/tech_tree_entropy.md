@@ -2,7 +2,7 @@
 title: 技術ツリー — エントロピー・パランティ粒子系ブランチ
 type: note
 date: 2026-04-09
-related: [wiim_037, wiim_038, wiim_039, wiim_049, wiim_051, wiim_052, wiim_054, wiim_085, wiim_086, wiim_098, wiim_108, wiim_110, wiim_111]
+related: [wiim_037, wiim_038, wiim_039, wiim_049, wiim_051, wiim_052, wiim_054, wiim_085, wiim_086, wiim_098, wiim_108, wiim_110, wiim_111, wiim_005]
 ---
 
 ← [技術ツリー一覧](tech_tree.md)
@@ -73,6 +73,9 @@ flowchart LR
     E4 --> E_ECT[エクトロン g394\nエントロピー磁力——場として一括整流\nランダウアー原理を回避できる可能性]
     E5 --> E_ECT
     E_ECT --> E_RF[半永久レトロン場 wiim_098\n永久磁石類比：冷却＋エクトロン場で安定維持\nキュリー温度相当の臨界値が存在]
+
+    E5 --> E_TM[時間遡行粒子のタイムマシン wiim_005\nエントロピー増大で過去への移動を制限]
+    E_TM --> E23
 ```
 
 ### 実現限界

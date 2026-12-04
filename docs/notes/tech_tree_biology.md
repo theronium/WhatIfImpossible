@@ -2,7 +2,7 @@
 title: 技術ツリー — 生命系ブランチ
 type: note
 date: 2026-04-09
-related: [wiim_008, wiim_011, wiim_025, wiim_026, wiim_033, wiim_043, wiim_059, wiim_061, wiim_062, wiim_068, wiim_075, wiim_092, wiim_111, wiim_117, wiim_129, wiim_150]
+related: [wiim_008, wiim_011, wiim_025, wiim_026, wiim_033, wiim_043, wiim_059, wiim_061, wiim_062, wiim_068, wiim_075, wiim_092, wiim_111, wiim_117, wiim_129, wiim_150, wiim_018, wiim_093]
 ---
 
 ← [技術ツリー一覧](tech_tree.md)
@@ -14,7 +14,7 @@ related: [wiim_008, wiim_011, wiim_025, wiim_026, wiim_033, wiim_043, wiim_059, 
 flowchart LR
     B1[コズミックマイス wiim_008]
     B2[コスモシェル wiim_011]
-    B3[胞子技術 wiim_017 018]
+    B3[胞子技術 wiim_017 wiim_018]
 
     B9[地衣類・シアノバクテリア g187 g188\n宇宙耐性・光合成・窒素固定]
 
@@ -95,6 +95,10 @@ flowchart LR
     B1 --> B31[素材遺伝子 g441\n複合素材の製造仕様を遺伝子設計でエンコード]
     B4 --> B31
     B31 --> B32[マテリオマイス g444\n生きた素材製造装置——菌糸で複合素材を自律生産]
+
+    B4 --> B38[磁気帆生命体 wiim_092\nコスモシェル膜を光子帆にして回遊]
+    B17 --> B38
+    B38 --> B39[複合推進ヘリオスフィア生命体 wiim_093\n軌道域ごとに推進機構を切り替える]
 ```
 
 ### 生命系実現限界
