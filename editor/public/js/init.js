@@ -138,8 +138,16 @@ async function loadSymbols() {
 }
 
 // ── Init ─────────────────────────────────────────────────────────────
+// elkjs is a UMD bundle: when Monaco's AMD loader has set a global `define`,
+// it calls define() anonymously and the loader throws "Can only have one
+// anonymous define call per script file". Hide `define` while the ELK chunk loads.
+const withoutAmdDefine = async (load) => {
+  const amdDefine = window.define;
+  window.define = undefined;
+  try { return await load(); } finally { window.define = amdDefine; }
+};
 import('/elk/mermaid-layout-elk.esm.min.mjs').then(m => {
-  mermaid.registerLayoutLoaders(m.default);
+  mermaid.registerLayoutLoaders(m.default.map(l => ({ ...l, loader: () => withoutAmdDefine(l.loader) })));
 }).catch(() => {});
 mermaid.initialize({ startOnLoad: false, theme: 'dark' });
 (async () => {
