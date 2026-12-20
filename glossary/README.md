@@ -37,7 +37,7 @@ SF・物理学・宇宙論・哲学・生物学にまたがる用語を収録し
 説明文
 ```
 
-用語数: **551**
+用語数: **556**
 
 ---
 
@@ -45,16 +45,22 @@ SF・物理学・宇宙論・哲学・生物学にまたがる用語を収録し
 
 | ID | 用語 | English | カテゴリ |
 |----|------|---------|----------|
+| g559 | [オズマ問題](philosophy.md) | Ozma Problem | philosophy |
+| g558 | [アンフィコズム](mathematics.md) | Amphicosm | mathematics |
+| g557 | [宇宙マイクロ波背景放射](astronomy.md) | Cosmic Microwave Background | astronomy |
+| g556 | [ニュートリノ](particle.md) | Neutrino | particle |
+| g555 | [パリティの破れ](particle.md) | Parity Violation | particle |
 | g554 | [ヘリオヴェイン](wiim-engineering.md) | Heliovane | wiim-engineering |
 | g553 | [ヘリオポッド](wiim-engineering.md) | Heliopod | wiim-engineering |
 | g552 | [ヘリオモール](wiim-engineering.md) | Heliomole | wiim-engineering |
 | g551 | [真空崩壊の庭](wiim-concepts.md) | Garden of Vacuum Decay | wiim-concepts |
 | g550 | [ゲルツェンシュタイン効果](physics.md) | Gertsenshtein Effect | physics |
-| g549 | [等価原理](physics.md) | Equivalence Principle | physics |
-| g548 | [準粒子](quantum.md) | Quasiparticle | quantum |
-| g547 | [静止トランスファ軌道](astronomy.md) | Geostationary Transfer Orbit | astronomy |
-| g546 | [臨界傾斜角](astronomy.md) | Critical Inclination | astronomy |
-| g545 | [軌道傾斜角](astronomy.md) | Orbital Inclination | astronomy |
+
+
+
+
+
+
 
 
 

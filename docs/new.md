@@ -4,6 +4,12 @@
 
 | 日付 | 種別 | ID | タイトル / 用語名 |
 |------|------|-----|-----------------|
+| 2026-12-10 | 記事 | wiim_153 | [メビウスの宇宙——一周すると鏡像になって帰ってくる宇宙は、自然の左右と両立するか](cosmology/wiim_153.md) |
+| 2026-12-10 | 用語 | g559 | [オズマ問題（Ozma Problem）](../glossary/philosophy.md#g559) |
+| 2026-12-10 | 用語 | g558 | [アンフィコズム（Amphicosm）](../glossary/mathematics.md#g558) |
+| 2026-12-10 | 用語 | g557 | [宇宙マイクロ波背景放射（Cosmic Microwave Background）](../glossary/astronomy.md#g557) |
+| 2026-12-10 | 用語 | g556 | [ニュートリノ（Neutrino）](../glossary/particle.md#g556) |
+| 2026-12-10 | 用語 | g555 | [パリティの破れ（Parity Violation）](../glossary/particle.md#g555) |
 | 2026-12-03 | 記事 | wiim_152 | [磁気嵐のない世界——ヘリオモールが完成したら、オーロラと宇宙ごみと文明はどう変わるか](cosmology/wiim_152.md) |
 | 2026-12-03 | 用語 | g554 | [ヘリオヴェイン（Heliovane）](../glossary/wiim-engineering.md#g554) |
 | 2026-12-03 | 用語 | g553 | [ヘリオポッド（Heliopod）](../glossary/wiim-engineering.md#g553) |
@@ -48,9 +54,3 @@
 | 2026-10-01 | 用語 | g533 | [ゴットのタイムマシン（Gott Time Machine）](../glossary/physics.md#g533) |
 | 2026-10-01 | 用語 | g532 | [反ド・ジッター空間（Anti-de Sitter Space）](../glossary/physics.md#g532) |
 | 2026-10-01 | 用語 | g531 | [年代保護仮説（Chronology Protection Conjecture）](../glossary/physics.md#g531) |
-| 2026-10-01 | 用語 | g530 | [マーゴラス＝レヴィティンの定理（Margolus–Levitin Theorem）](../glossary/quantum.md#g530) |
-| 2026-10-01 | 用語 | g529 | [経路積分（Path Integral）](../glossary/quantum.md#g529) |
-| 2026-10-01 | 用語 | g528 | [プランク定数（Planck Constant）](../glossary/quantum.md#g528) |
-| 2026-10-01 | 用語 | g527 | [作用（物理量）（Action）](../glossary/physics.md#g527) |
-| 2026-10-01 | 補遺 | — | [ブレーンヘリクス遺構説——先行文明のワープ装置は、時間を遡る装置でもあったか](notes/wiim_142_brane_helix_relic.md) |
-| 2026-10-01 | 補遺 | — | [技術ツリー — ブレーン宇宙移動系ブランチ](notes/tech_tree_brane.md) |
